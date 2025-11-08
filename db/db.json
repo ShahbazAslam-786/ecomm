@@ -1,0 +1,83 @@
+{
+    "product": [
+      {
+        "id": "3520131694983",
+        "name": "shahbaz Aslam",
+        "phone": "00923444465865",
+        "email": "zunnurainbuilders@gmail.com",
+        "password": "Shahbaz@44",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg"
+      },
+      {
+       "id": "3520126799669",
+        "name": "shahzad Faisal",
+        "phone": "00923004784238",
+        "email": "shahzadbuilders061@gmail.com",
+        "password": "Shahzad@47",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+
+      {
+       "id": "3520114390687",
+        "name": "Muhammad Aslam",
+        "phone": "00923004075565",
+        "email": "muhammadaslamjallo@gmail.com",
+        "password": "Aslam@7",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+
+      {
+       "id": "3520166493151",
+        "name": "Muhammad Qaisar",
+        "phone": "00923024242783",
+        "email": "qaisarmiraj12@gmail.com",
+        "password": "cmihfr943j",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+
+      {
+       "id": "3520164652165",
+        "name": "Addil Arshad",
+        "phone": "00923014985545",
+        "email": "adilarshad085@gmail.com",
+        "password": "Adilirshad@7",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+     
+      {
+       "id": "3520199749387",
+        "name": "Abdul jabbar",
+        "phone": "00923064077090",
+        "email": "hameedjathol3@gmail.com",
+        "password": "Hameed@123",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+
+      {
+       "id": "3520110949075",
+        "name": "LUQMAN ALI",
+        "phone": "00923234662761",
+        "email": "luqmanali728@gmail.com",
+        "password": "Luqman@466",
+        "network": "Warid",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      },
+      
+      {
+       "id": "3520132979721",
+        "name": "KHADIM HUSSAIN",
+        "phone": "00923007886250",
+        "email": "khadimmanufacture@gmail.com",
+        "password": "Khadim@12",
+        "network": "jazz",
+        "photo": "https://thumbs.dreamstime.com/b/vector-illustration-avatar-dummy-logo-collection-image-icon-stock-isolated-object-set-symbol-web-137160339.jpg" 
+      }
+      
+    ]
+}

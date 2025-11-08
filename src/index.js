@@ -5,12 +5,14 @@ import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { Provider } from 'react-redux';
 import Store from './redux/store';
+import { BrowserRouter } from 'react-router-dom';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-console.warn(Store)
 root.render(
     <Provider store={Store}>
+        <BrowserRouter>
     <App />
+    </BrowserRouter>
     </Provider>
 );
 
